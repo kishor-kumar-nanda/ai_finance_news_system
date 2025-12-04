@@ -15,7 +15,7 @@ This document describes the architecture, design decisions, and technical detail
 ```mermaid
 graph TB
     subgraph "Client Layer"
-        UI[Streamlit UI]
+        UI[Next.js Frontend]
         API_CLIENT[API Clients]
     end
     
