@@ -314,16 +314,6 @@ query = "Interest rate impact"
 
 ---
 
-## 📈 Future Enhancements
-
-- [ ] Sentiment-based price prediction
-- [ ] Real-time WebSocket alerts
-- [ ] Supply chain impact modeling
-- [ ] Multi-lingual support (Hindi, regional languages)
-- [ ] Historical sentiment-return correlation
-
----
-
 ## 🤝 Contributing
 
 This is a challenge submission. For questions or suggestions, please contact the repository maintainer.
@@ -333,19 +323,6 @@ This is a challenge submission. For questions or suggestions, please contact the
 ## 📄 License
 
 [Specify License]
-
----
-
-## 🏆 Challenge Compliance
-
-**Status: 85% Complete**
-
-| Category | Weight | Score | Status |
-|----------|--------|-------|--------|
-| Functional Correctness | 40% | 35/40 | ✅ |
-| Technical Implementation | 30% | 28/30 | ✅ |
-| Innovation & Completeness | 20% | 16/20 | ✅ |
-| Documentation & Demo | 10% | 7/10 | 🔄 |
 
 ---
 
